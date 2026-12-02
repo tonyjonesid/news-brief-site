@@ -1,8 +1,8 @@
 {
- "asof": "2026-12-01",
+ "asof": "2026-12-02",
  "window": [
-  "2026-11-24",
-  "2026-12-22"
+  "2026-11-25",
+  "2026-12-23"
  ],
  "brevard_meetings": [
   {
@@ -11,9 +11,40 @@
    "date": "2026-12-16",
    "time": "1:30 PM",
    "where": "Commission Room",
-   "detail": null,
-   "agenda_pdf": null,
-   "items": []
+   "detail": "https://brevardfl.legistar.com/MeetingDetail.aspx?ID=1445135&GUID=249F0C57-3423-41FC-A595-803467536156&Options=info|&Search=",
+   "agenda_pdf": "https://brevardfl.legistar.com/View.ashx?M=A&ID=1445135&GUID=249F0C57-3423-41FC-A595-803467536156",
+   "items": [
+    {
+     "no": "H.1.",
+     "type": "Public Hearing",
+     "title": "Thirrel A. Altman Sr. Trust and Roberta M. Altman Trust (Jason Wadsworth) request two variances of Chapter 62, Article VI, Brevard County Code for a principal structure and a fence in a BU-1 zoning classification. (26V00039) (Tax Account 2719506 and 2719507) (District 4)",
+     "link": "https://brevardfl.legistar.com/LegislationDetail.aspx?ID=8334244&GUID=739898F4-96AF-4FBE-B28F-DDB4F3F2194D&Options=&Search="
+    },
+    {
+     "no": "H.2.",
+     "type": "Public Hearing",
+     "title": "Rebecca Christine Schenck Management Trust (Rebecca Schenck) requests a variance of Chapter 62, Article VI, Brevard County Code for a wall in an EU-2 zoning classification. (26V00066) (Tax Account 2413522) (District 2)",
+     "link": "https://brevardfl.legistar.com/LegislationDetail.aspx?ID=8334245&GUID=317E7A0C-DD09-41E0-A536-DD3E64C12BC8&Options=&Search="
+    },
+    {
+     "no": "H.3.",
+     "type": "Public Hearing",
+     "title": "Vincent L. Bauer and Gabriele Bauer Cornish request two variances of Chapter 62, Article VI, Brevard County Code for the required lot size and an accessory structure (shed) in a proposed AU zoning classification (currently zoned GU). (26V00069) (Tax Account 2314106) (District 1)",
+     "link": "https://brevardfl.legistar.com/LegislationDetail.aspx?ID=8334246&GUID=53282E22-B88A-4425-9E54-DD04A3AAA0E0&Options=&Search="
+    },
+    {
+     "no": "H.4.",
+     "type": "Public Hearing",
+     "title": "Scott Apelgren requests a variance of Chapter 62, Article VI, Brevard County Code for a side setback in an RU-1-9 zoning classification. (26V00074) (Tax Account 2727903) (District 5)",
+     "link": "https://brevardfl.legistar.com/LegislationDetail.aspx?ID=8334247&GUID=F1141651-4EF8-4A3D-BED5-EC1E5EE39D89&Options=&Search="
+    },
+    {
+     "no": "H.5.",
+     "type": "Public Hearing",
+     "title": "William M. and Lang L. Alexander (Tom Brooks) request a variance of Chapter 62, Article VI, Brevard County Code, for a proposed dock in a PUD zoning classification. (26V00065) (Tax Account 2413043) (District 2) TABLED AT 11-18-26 BOARD OF ADJUSTMENT MEETING",
+     "link": "https://brevardfl.legistar.com/LegislationDetail.aspx?ID=8334248&GUID=19D3C685-BFB0-4CC8-89C2-8AA5BDA32A9E&Options=&Search="
+    }
+   ]
   },
   {
    "county": "Brevard",
@@ -44,6 +75,27 @@
    "url": "https://www.tampa.gov/document/notice-public-meeting-12-03-2026-city-council-regular-agenda-198426",
    "date": "2026-12-03",
    "kind": "council notice"
+  },
+  {
+   "city": "Tampa",
+   "title": "Notice of City Council QJ Evening Meeting",
+   "url": "https://www.tampa.gov/document/notice-city-council-qj-evening-meeting-12-03-2026-198686",
+   "date": "2026-12-03",
+   "kind": "quasi-judicial (zoning) hearing"
+  },
+  {
+   "city": "Tampa",
+   "title": "Notice of CRA Regular Meeting",
+   "url": "https://www.tampa.gov/document/notice-cra-regular-meeting-12-10-2026-198706",
+   "date": "2026-12-10",
+   "kind": "council notice"
+  },
+  {
+   "city": "Tampa",
+   "title": "Notice of City Council QJ Evening Meeting",
+   "url": "https://www.tampa.gov/document/notice-city-council-qj-evening-meeting-12-10-2026-198696",
+   "date": "2026-12-10",
+   "kind": "quasi-judicial (zoning) hearing"
   }
  ],
  "hillsborough_links": [
@@ -64,6 +116,12 @@
   }
  ],
  "hillsborough_items": [
+  {
+   "county": "Hillsborough",
+   "title": "Agenda - BOCC Public Hearing - CPA \u00b7 2026-12-10",
+   "date": "2026-12-10",
+   "url": "https://eagenda.hcfl.gov/portal/PTL29560/open/OBJ3Y7W85"
+  },
   {
    "county": "Hillsborough",
    "title": "Agenda - BOCC Public Hearing - CPA \u00b7 2026-10-08",
@@ -237,12 +295,6 @@
    "title": "Agenda - BOCC 2nd Public Hearing - LDC \u00b7 2025-05-08",
    "date": "2025-05-08",
    "url": "https://eagenda.hcfl.gov/portal/PTL29560/open/OBJWL57LL"
-  },
-  {
-   "county": "Hillsborough",
-   "title": "Agenda - BOCC Public Hearing - CPA \u00b7 2025-04-10",
-   "date": "2025-04-10",
-   "url": "https://eagenda.hcfl.gov/portal/PTL29560/open/OBJ567LQW"
   },
   {
    "county": "Hillsborough",
