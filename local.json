@@ -1,8 +1,8 @@
 {
- "asof": "2026-12-10",
+ "asof": "2026-12-11",
  "window": [
-  "2026-12-03",
-  "2026-12-31"
+  "2026-12-04",
+  "2027-01-01"
  ],
  "brevard_meetings": [
   {
@@ -132,17 +132,17 @@
  "tampa_notices": [
   {
    "city": "Tampa",
-   "title": "Notice of CRA Regular Meeting",
-   "url": "https://www.tampa.gov/document/notice-cra-regular-meeting-12-10-2026-198706",
-   "date": "2026-12-10",
-   "kind": "council notice"
-  },
-  {
-   "city": "Tampa",
    "title": "Notice of City Council QJ Evening Meeting",
    "url": "https://www.tampa.gov/document/notice-city-council-qj-evening-meeting-12-10-2026-198696",
    "date": "2026-12-10",
    "kind": "quasi-judicial (zoning) hearing"
+  },
+  {
+   "city": "Tampa",
+   "title": "Notice of Public Meeting City Council Regular Agenda",
+   "url": "https://www.tampa.gov/document/notice-public-meeting-12-17-2026-city-council-regular-agenda-199366",
+   "date": "2026-12-17",
+   "kind": "council notice"
   }
  ],
  "hillsborough_links": [
