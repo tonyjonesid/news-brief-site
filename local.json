@@ -1,8 +1,8 @@
 {
- "asof": "2026-12-17",
+ "asof": "2026-12-18",
  "window": [
-  "2026-12-10",
-  "2027-01-07"
+  "2026-12-11",
+  "2027-01-08"
  ],
  "brevard_meetings": [
   {
@@ -45,98 +45,10 @@
      "link": "https://brevardfl.legistar.com/LegislationDetail.aspx?ID=8334248&GUID=19D3C685-BFB0-4CC8-89C2-8AA5BDA32A9E&Options=&Search="
     }
    ]
-  },
-  {
-   "county": "Brevard",
-   "body": "Brevard County Board of County Commissioners",
-   "date": "2026-12-10",
-   "time": "5:00 PM",
-   "where": "Commission Chambers Zoning",
-   "detail": "https://brevardfl.legistar.com/MeetingDetail.aspx?ID=1350568&GUID=7961D38A-C614-47AA-AC7B-58F422FDD763&Options=info|&Search=",
-   "agenda_pdf": "https://brevardfl.legistar.com/View.ashx?M=A&ID=1350568&GUID=7961D38A-C614-47AA-AC7B-58F422FDD763",
-   "items": [
-    {
-     "no": "H.1.",
-     "type": "Public Hearing",
-     "title": "Consideration of a Tentative Settlement Agreement under the Florida Land Use and Environmental Dispute Resolution Act (\"FLUEDRA\") for Property with Tax Accounts 2316605, 2316606, 2316607 and 2316617 (the \"Property\"), located in Merritt Island, Florida (District 2).",
-     "link": "https://brevardfl.legistar.com/LegislationDetail.aspx?ID=8344213&GUID=8C670267-E4AF-4733-A4E0-1AB13D33D954&Options=&Search="
-    },
-    {
-     "no": "H.2.",
-     "type": "Public Hearing",
-     "title": "Cirrus Properties LLC (David Bassford) requests a change from BU-2 (Retail, Warehousing and Wholesale Commercial) with a BDP to BU-2 with an amendment to the existing BDP. (26Z00011) (Tax Account 2602467, 2602464, 2602466, 2602468) (District 4) - THIS ITEM IS REQUESTED TO BE CONTINUED.",
-     "link": "https://brevardfl.legistar.com/LegislationDetail.aspx?ID=8344214&GUID=94A6C3EE-FA67-4299-A39B-AE6577090353&Options=&Search="
-    },
-    {
-     "no": "H.3.",
-     "type": "Public Hearing",
-     "title": "Thankachan and Siji Joseph (Greg Jean-Denis) request a zoning classification change from BU-1 with a BDP to BU-1 and removal of the existing BDP and addition of a new BDP (26Z00030) (Tax Account 2411235) (District 1)",
-     "link": "https://brevardfl.legistar.com/LegislationDetail.aspx?ID=8344215&GUID=F21CF80C-D74A-4F27-B18F-4437D3A910F5&Options=&Search="
-    },
-    {
-     "no": "H.4.",
-     "type": "Public Hearing",
-     "title": "Donald S. Minnick and Norman D. White request a zoning classification change from RU-1-13 to AU with a BDP (26Z00035) (Tax Account 2103946) (District 1)",
-     "link": "https://brevardfl.legistar.com/LegislationDetail.aspx?ID=8344216&GUID=19E75421-B8F7-429C-8A9A-FCFA5F364B46&Options=&Search="
-    },
-    {
-     "no": "H.5.",
-     "type": "Public Hearing",
-     "title": "Jacob Aaron and Sierra Danielle Rosenthal request a Small-Scale Comprehensive Plan Amendment (26S.11) to change the Future Land Use designation from PI to RES 4. (26SS00011) (Tax Account 2411620) (District 2)",
-     "link": "https://brevardfl.legistar.com/LegislationDetail.aspx?ID=8344217&GUID=7DE5F171-BDD7-4739-98C1-E85C0B74C189&Options=&Search="
-    },
-    {
-     "no": "H.6.",
-     "type": "Public Hearing",
-     "title": "Jacob Aaron and Sierra Danielle Rosenthal request a zoning classification change from PIP to SR. (26Z00040) (Tax Account 2411620) (District 2)",
-     "link": "https://brevardfl.legistar.com/LegislationDetail.aspx?ID=8344218&GUID=C2460B00-16FB-4F41-8468-59813ABDA368&Options=&Search="
-    },
-    {
-     "no": "H.7.",
-     "type": "Public Hearing",
-     "title": "Jerome C & Cheryl Cicoli are requesting a zoning classification change from BU-1 to SR. (26Z00042) (Tax Account 3008103) (District 3)",
-     "link": "https://brevardfl.legistar.com/LegislationDetail.aspx?ID=8344219&GUID=43B74C9E-2ABF-418F-8FB9-7AD35B179B66&Options=&Search="
-    },
-    {
-     "no": "H.8.",
-     "type": "Public Hearing",
-     "title": "Nancy E. Ruiz (Michael Coop, Sr.) is requesting a zoning classification change from AU to RR-1. (26Z00043) (Tax Account 2002158) (District 1)",
-     "link": "https://brevardfl.legistar.com/LegislationDetail.aspx?ID=8344220&GUID=25C64C8A-A445-4BCA-9D0C-85413FB31849&Options=&Search="
-    },
-    {
-     "no": "H.10.",
-     "type": "Public Hearing",
-     "title": "Bernard B Burklund Jr., Francis Kay Burklund and Janis Lucas (Blair Knighting) are requesting a Small-Scale Comprehensive Plan Amendment (26S.10) to change the Future Land Use designation from RES 15 and PI to CC. (26SS00010) (Tax Account 2217394) (District 1)",
-     "link": "https://brevardfl.legistar.com/LegislationDetail.aspx?ID=8344222&GUID=3F2256BF-9646-490C-BB40-7BE86B812D9B&Options=&Search="
-    },
-    {
-     "no": "H.11.",
-     "type": "Public Hearing",
-     "title": "Bernard B Burklund Jr., Francis Kay Burklund and Janis Lucas (Blair Knighting) are requesting a zoning classification change from RU-2-10(5) (Medium-Density Multiple-Family Residential) and PIP (Planned Industrial Park) to BU-1 (General Retail Commercial) (26Z00037) (Tax Account 2217394) (District 1",
-     "link": "https://brevardfl.legistar.com/LegislationDetail.aspx?ID=8344223&GUID=C2A283A0-FFF4-4CEB-B3A9-354BBF922E6F&Options=&Search="
-    }
-   ]
-  },
-  {
-   "county": "Brevard",
-   "body": "Transportation Planning Office",
-   "date": "2026-12-10",
-   "time": "1:30 PM",
-   "where": "1100 Rockledge Blvd, Rockledge",
-   "detail": null,
-   "agenda_pdf": null,
-   "items": []
   }
  ],
  "tampa_news": [],
  "tampa_notices": [
-  {
-   "city": "Tampa",
-   "title": "Notice of City Council QJ Evening Meeting",
-   "url": "https://www.tampa.gov/document/notice-city-council-qj-evening-meeting-12-10-2026-198696",
-   "date": "2026-12-10",
-   "kind": "quasi-judicial (zoning) hearing"
-  },
   {
    "city": "Tampa",
    "title": "Notice of Public Meeting City Council Regular Agenda",
