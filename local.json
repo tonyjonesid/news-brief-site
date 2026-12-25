@@ -1,20 +1,12 @@
 {
- "asof": "2026-12-24",
+ "asof": "2026-12-25",
  "window": [
-  "2026-12-17",
-  "2027-01-14"
+  "2026-12-18",
+  "2027-01-15"
  ],
  "brevard_meetings": [],
  "tampa_news": [],
- "tampa_notices": [
-  {
-   "city": "Tampa",
-   "title": "Notice of Public Meeting City Council Regular Agenda",
-   "url": "https://www.tampa.gov/document/notice-public-meeting-12-17-2026-city-council-regular-agenda-199366",
-   "date": "2026-12-17",
-   "kind": "council notice"
-  }
- ],
+ "tampa_notices": [],
  "hillsborough_links": [
   {
    "county": "Hillsborough",
