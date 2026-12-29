@@ -1,12 +1,20 @@
 {
- "asof": "2026-12-28",
+ "asof": "2026-12-29",
  "window": [
-  "2026-12-21",
-  "2027-01-18"
+  "2026-12-22",
+  "2027-01-19"
  ],
  "brevard_meetings": [],
  "tampa_news": [],
- "tampa_notices": [],
+ "tampa_notices": [
+  {
+   "city": "Tampa",
+   "title": "notice-public-meeting-01-07-2027-city-council-regular-agenda-199961",
+   "url": "https://www.tampa.gov/document/notice-public-meeting-01-07-2027-city-council-regular-agenda-199961",
+   "date": "2027-01-07",
+   "kind": "council notice"
+  }
+ ],
  "hillsborough_links": [
   {
    "county": "Hillsborough",
