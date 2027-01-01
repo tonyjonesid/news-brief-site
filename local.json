@@ -1,10 +1,153 @@
 {
- "asof": "2026-12-31",
+ "asof": "2027-01-01",
  "window": [
-  "2026-12-24",
-  "2027-01-21"
+  "2026-12-25",
+  "2027-01-22"
  ],
- "brevard_meetings": [],
+ "brevard_meetings": [
+  {
+   "county": "Brevard",
+   "body": "Board of Adjustment",
+   "date": "2027-01-13",
+   "time": "1:30 PM",
+   "where": "Commission Room",
+   "detail": "https://brevardfl.legistar.com/MeetingDetail.aspx?ID=1473087&GUID=360E92BD-0B24-4489-A98F-C133848A0165&Options=info|&Search=",
+   "agenda_pdf": "https://brevardfl.legistar.com/View.ashx?M=A&ID=1473087&GUID=360E92BD-0B24-4489-A98F-C133848A0165",
+   "items": [
+    {
+     "no": "H.1.",
+     "type": "Public Hearing",
+     "title": "Santiago Jimenez & Karina D. Jimenez Revocable Trust requests a variance of Chapter 62, Article VI, Brevard County Code for an accessory structure (pergola under an existing pool enclosure) in a PUD (Planned Unit Development) zoning classification. (26V00072) (Tax Account 2536744) (District 4)",
+     "link": "https://brevardfl.legistar.com/LegislationDetail.aspx?ID=8360733&GUID=54E78EDE-6CC0-4EE8-A704-4B5839FEFB81&Options=&Search="
+    },
+    {
+     "no": "H.2.",
+     "type": "Public Hearing",
+     "title": "PetCare Property Holdings, LLC (Natali S. Ibarra) requests a variance of Chapter 62, Article VI, Brevard County Code for a side yard setback (south side) in a BU-1 (General Retail Commercial) zoning classification. (26V00075) (Tax Account 2417277) (District 2)",
+     "link": "https://brevardfl.legistar.com/LegislationDetail.aspx?ID=8360734&GUID=8DE427B1-6297-47DB-B8BC-C8BA29FFF235&Options=&Search="
+    },
+    {
+     "no": "H.3.",
+     "type": "Public Hearing",
+     "title": "Totally Storage LLC (James Martin) requests a variance of Chapter 62, Article VI, Brevard County Code for the required height limit for a fence in a BU-2 (Retail, Warehousing and Wholesale Commercial) zoning classification. (26V00078) (Tax Account 2424490) (District 2)",
+     "link": "https://brevardfl.legistar.com/LegislationDetail.aspx?ID=8360735&GUID=2247C96A-5278-4487-A47F-27C593373F62&Options=&Search="
+    },
+    {
+     "no": "H.4.",
+     "type": "Public Hearing",
+     "title": "Scott Apelgren requests a variance of Chapter 62, Article VI, Brevard County Code for a side setback in an RU-1-9 (Single-Family Residential) zoning classification. (26V00074) (Tax Account 2727903) (District 5) TABLED AT 12-16-2026 BOARD OF ADJUSTMENT MEETING",
+     "link": "https://brevardfl.legistar.com/LegislationDetail.aspx?ID=8360736&GUID=62D776E9-0031-4978-AE27-BD887CAB352E&Options=&Search="
+    },
+    {
+     "no": "H.5.",
+     "type": "Public Hearing",
+     "title": "Thirrel A. Altman Sr. Trust and Roberta M. Altman Trust (Jason Wadsworth) request two variances of Chapter 62, Article VI, Brevard County Code for a principal structure and a fence in a BU-1 (General Retail Commercial) zoning classification. (26V00039) (Tax Account 2719506 and 2719507) (District 4) ",
+     "link": "https://brevardfl.legistar.com/LegislationDetail.aspx?ID=8360715&GUID=51F2B02D-704F-470E-AF49-31DC2B719E88&Options=&Search="
+    },
+    {
+     "no": "H.6.",
+     "type": "Public Hearing",
+     "title": "Health First Shared Services Inc (Cole Oliver) requests six variances of Chapter 62, Article IX, Brevard County Code for on-premises signs in a PUD (Planned Unit Development) zoning classification. (26V00083) (Tax Account 2427785) (District 2)",
+     "link": "https://brevardfl.legistar.com/LegislationDetail.aspx?ID=8360737&GUID=37E85CBD-58E0-4A83-8D2E-A375F9DFF5D9&Options=&Search="
+    }
+   ]
+  },
+  {
+   "county": "Brevard",
+   "body": "Planning and Zoning Board / Local Planning Agency",
+   "date": "2027-01-11",
+   "time": "3:00 PM",
+   "where": "Commission Room",
+   "detail": "https://brevardfl.legistar.com/MeetingDetail.aspx?ID=1460284&GUID=75F93505-FE0E-4B03-9DAE-5CAA306EB0AD&Options=info|&Search=",
+   "agenda_pdf": "https://brevardfl.legistar.com/View.ashx?M=A&ID=1460284&GUID=75F93505-FE0E-4B03-9DAE-5CAA306EB0AD",
+   "items": [
+    {
+     "no": "H.1.",
+     "type": "Public Hearing",
+     "title": "Kaydenlew LLC (Clayton Bennett) requests a Small-Scale Comprehensive Plan Amendment (26S.12) to change the Future Land Use designation from NC and CC to CC. (25SS00010) (Tax Account 2606074 and 2606073) (District 4)",
+     "link": "https://brevardfl.legistar.com/LegislationDetail.aspx?ID=8359939&GUID=DED99169-A9B7-41D8-A129-03C582FBBFAD&Options=&Search="
+    },
+    {
+     "no": "H.2.",
+     "type": "Public Hearing",
+     "title": "Kaydenlew LLC (Clayton Bennett) requests a zoning classification change from RU-1-13 (Single-Family Residential), GU (General Use), and BU-1 (General Retail Commercial) to BU-1 (General Retail Commercial). (25Z00041) (Tax Account 2606074 and 2606073 {portion of}) (District 4)",
+     "link": "https://brevardfl.legistar.com/LegislationDetail.aspx?ID=8359940&GUID=5F13CD74-1447-4B24-85E7-85B5A869FD3D&Options=&Search="
+    },
+    {
+     "no": "H.3.",
+     "type": "Public Hearing",
+     "title": "Kaydenlew LLC (Clayton Bennett) requests a zoning classification change from RU-1-13, GU, and BU-1 to BU-2. (25Z00042) (Tax Account 2606074 {portion of}) (District 4)",
+     "link": "https://brevardfl.legistar.com/LegislationDetail.aspx?ID=8359941&GUID=380FB38D-A37A-4BAF-A4E4-62B8489B9FB7&Options=&Search="
+    },
+    {
+     "no": "H.4.",
+     "type": "Public Hearing",
+     "title": "G&L Storage, LLC (Kim Rezanka) requests a zoning classification change from AU to BU-2. (26Z00026) (Tax Account 2410555) (District 2)",
+     "link": "https://brevardfl.legistar.com/LegislationDetail.aspx?ID=8359942&GUID=93EA9ABC-40B7-4211-B032-7F73E0681D42&Options=&Search="
+    },
+    {
+     "no": "H.5.",
+     "type": "Public Hearing",
+     "title": "Louis Owen Barlow requests a zoning classification change from RR-1 to AU. (26Z00044) (Tax Account 2104665) (District 1)",
+     "link": "https://brevardfl.legistar.com/LegislationDetail.aspx?ID=8359943&GUID=002928B3-BC0E-4EBB-885E-7F04F7151AE5&Options=&Search="
+    },
+    {
+     "no": "H.6.",
+     "type": "Public Hearing",
+     "title": "Roberto & Cynthia Matus request a Small-Scale Comprehensive Plan Amendment (26S.13) to change the Future Land Use designation from RES 1 to RES 4. (26SS00012) (Tax Account 2322866) (District 1)",
+     "link": "https://brevardfl.legistar.com/LegislationDetail.aspx?ID=8359944&GUID=0198A287-6B21-4A6A-A211-84C64EEAE392&Options=&Search="
+    },
+    {
+     "no": "H.7.",
+     "type": "Public Hearing",
+     "title": "Roberto & Cynthia Matus request a zoning classification change from RR-1 and AU to RU-1-11. (26Z00045) (Tax Account 2322866) (District 1)",
+     "link": "https://brevardfl.legistar.com/LegislationDetail.aspx?ID=8359945&GUID=C2E9271A-2902-456C-8E89-5FFB2CC553E6&Options=&Search="
+    },
+    {
+     "no": "H.8.",
+     "type": "Public Hearing",
+     "title": "Robert & Jordan Lutes request a zoning classification change from RU-1-7 to RU-1-11. (26Z00048) (Tax Account 2851436) (District 5)",
+     "link": "https://brevardfl.legistar.com/LegislationDetail.aspx?ID=8359946&GUID=47DA28E0-85C6-446C-94FB-C223ECDD4EE9&Options=&Search="
+    },
+    {
+     "no": "H.9.",
+     "type": "Public Hearing",
+     "title": "Life Style Homes Builders Inc (Jordan Luhn) request a zoning classification change from RU-1-7 to RU-1-11. (26Z00049) (Tax Account 2800490) ((District 5)",
+     "link": "https://brevardfl.legistar.com/LegislationDetail.aspx?ID=8359947&GUID=68546D55-5EF9-4843-8093-1812C2B59495&Options=&Search="
+    },
+    {
+     "no": "H.10.",
+     "type": "Public Hearing",
+     "title": "Robin Mitchell Matheny requests a zoning classification change from GU to RU-2-8. (26Z00051) (Tax Account 2108095) (District 1)",
+     "link": "https://brevardfl.legistar.com/LegislationDetail.aspx?ID=8359948&GUID=46D8BDAB-B6F4-4FD9-B775-245391924960&Options=&Search="
+    },
+    {
+     "no": "H.12.",
+     "type": "Public Hearing",
+     "title": "Evan Carr (Monica Pritchard) requests a zoning classification change from EU and RU-1-9 to SEU. (26Z00055) (Tax Account 2417000, 2417006, and 2417001) (District 2)",
+     "link": "https://brevardfl.legistar.com/LegislationDetail.aspx?ID=8359950&GUID=A267139A-B0D5-4AB4-857C-477757A71911&Options=&Search="
+    },
+    {
+     "no": "H.13.",
+     "type": "Public Hearing",
+     "title": "New Albany, LLC (Kim Rezanka) requests a Small-Scale Comprehensive Plan Amendment (26S.15) to change the Future Land Use designation from RES 1 to RES 2. (26SS00014) (Tax Account 2441238) (District 1)",
+     "link": "https://brevardfl.legistar.com/LegislationDetail.aspx?ID=8359951&GUID=E55BBE34-9BE2-46D4-8134-F46B7AB77636&Options=&Search="
+    },
+    {
+     "no": "H.14.",
+     "type": "Public Hearing",
+     "title": "New Albany, LLC (Kim Rezanka) requests a zoning classification change from AU to RU-1-7 with a Binding Development Plan. (26Z00058) (Tax Account 2441238) (District 1)",
+     "link": "https://brevardfl.legistar.com/LegislationDetail.aspx?ID=8359952&GUID=C3307201-F017-4B92-931E-E9729C4D9695&Options=&Search="
+    },
+    {
+     "no": "H.15.",
+     "type": "Public Hearing",
+     "title": "Manav Mandir Inc. (Landon Sheer) requests a zoning classification change from AU with a CUP to RA-2-6. (26Z00023) (Tax Account 2627149) (District 4)",
+     "link": "https://brevardfl.legistar.com/LegislationDetail.aspx?ID=8359938&GUID=09A4914A-146D-4322-8AED-B85EFA14C4B5&Options=&Search="
+    }
+   ]
+  }
+ ],
  "tampa_news": [],
  "tampa_notices": [
   {
